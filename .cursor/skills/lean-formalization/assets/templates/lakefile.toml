@@ -1,0 +1,21 @@
+name = "{{PACKAGE}}"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["{{PACKAGE}}"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "{{MATHLIB_SCOPE}}"
+rev = "{{MATHLIB_REV}}"
+
+[[require]]
+name = "{{STATLEAN_NAME}}"
+git = "{{STATLEAN_GIT}}"
+rev = "{{STATLEAN_REV}}"
+
+[[lean_lib]]
+name = "{{PACKAGE}}"

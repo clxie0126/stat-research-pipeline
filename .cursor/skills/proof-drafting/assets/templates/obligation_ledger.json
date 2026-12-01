@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "package": "proof-drafting",
+  "module": "<MODULE_ID>",
+  "updated_at": "",
+  "overall_status": "PROVABLE_AS_STATED",
+  "obligations": [
+    {
+      "id": "<LEM-or-THM-ID>",
+      "status": "PROVABLE_AS_STATED",
+      "corrected_claim": null,
+      "blockage": null
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "obligation_id": "<LEM-or-THM-ID>",
+      "summary": "short description of the implication",
+      "closure": "CLOSED-LOCAL",
+      "citation": null,
+      "applicability": null,
+      "suggested_use_tag": "A",
+      "notes": ""
+    },
+    {
+      "id": "S2",
+      "obligation_id": "<LEM-or-THM-ID>",
+      "summary": "invoke named external result",
+      "closure": "CLOSED-CITED",
+      "citation": "Name of theorem / inequality",
+      "applicability": {
+        "clause_used": "",
+        "assumption_map": "",
+        "conclusion_fit": ""
+      },
+      "suggested_use_tag": "A",
+      "notes": ""
+    }
+  ],
+  "awaiting_user": false,
+  "awaiting_user_reason": null,
+  "notes": "Step closure CLOSED-LOCAL/CLOSED-CITED is informal only. Graph closure=closed is written solely by proof-verification."
+}

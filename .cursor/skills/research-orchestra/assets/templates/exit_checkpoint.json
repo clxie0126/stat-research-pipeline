@@ -1,0 +1,14 @@
+{
+  "checkpoint": "E1",
+  "revises_completed": 0,
+  "reviews_completed": 0,
+  "target_venue": "",
+  "contribution_evaluation": "",
+  "meets_target_venue": "unset",
+  "venue_gap": "",
+  "optimization_suggestions": [],
+  "major_change": false,
+  "plan": [],
+  "needs_lean": false,
+  "lean_obligations": []
+}

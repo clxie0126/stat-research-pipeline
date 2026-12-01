@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "package": "patterned-prose",
+  "manuscript_path": "manuscript/main.tex",
+  "current_round_label": "R0",
+  "open_count": 0,
+  "escalate_count": 0,
+  "findings": [
+    {
+      "id": "DAI-R0-01",
+      "round_label": "R0",
+      "category": "cliche",
+      "status": "open",
+      "summary": "",
+      "notes": ""
+    }
+  ],
+  "next_action": "manuscript-writing DAI apply on open DAI-* findings"
+}

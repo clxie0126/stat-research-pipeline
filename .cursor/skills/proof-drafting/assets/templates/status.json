@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "module": "<MODULE_ID>",
+  "status": "drafting",
+  "overall_provability": null,
+  "obligations_done": [],
+  "obligations_blocked": [],
+  "awaiting_user": false,
+  "updated_at": "",
+  "notes": ""
+}

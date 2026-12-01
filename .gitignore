@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+.cursor/secrets/
+*.env
+.env
+.env.*
+
+workspace/*
+!workspace/.gitkeep

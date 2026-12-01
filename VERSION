@@ -1,0 +1,5 @@
+snapshot_date: 2026-11-29
+submitted: .cursor/skills/
+contracts: 15
+module: humanizer/abstract-writing/SKILL.md is the humanizer-abstract module
+excluded: __pycache__, *.pyc, venue-adaptation

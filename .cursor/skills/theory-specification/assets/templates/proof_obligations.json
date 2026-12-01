@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "package": "theory-specification",
+  "stage": "stage1",
+  "locks": {
+    "d": "fixed",
+    "B": 1,
+    "n_equals_N": true,
+    "classical_track": "OLS",
+    "quantization_targets": ["data", "parameter", "gradient"]
+  },
+  "sources": {
+    "delta_spec": "delta/delta_spec.json",
+    "theory_plan": "plans/theory_plan.md",
+    "assumptions": "theory/assumptions.md",
+    "notation": "theory/notation_freeze.md",
+    "research_proposal": "",
+    "proposal_manifest": "inputs/proposal_manifest.json",
+    "proof_seed_index": "plans/proof_seed_index.json"
+  },
+  "modules": [
+    {
+      "id": "M0-example",
+      "status": "specified",
+      "priority": 1,
+      "flags": ["example"],
+      "obligations": ["LEM-L1", "THM-T1"],
+      "proof_dir": "theory/proofs/M0-example/"
+    }
+  ],
+  "lemmas": [
+    {
+      "id": "LEM-L1",
+      "title": "TODO",
+      "depends_on": [],
+      "claim_ids": [],
+      "delta_ids": [],
+      "status": "specified"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "THM-T1",
+      "title": "TODO",
+      "depends_on": ["LEM-L1"],
+      "claim_ids": [],
+      "delta_ids": [],
+      "status": "specified"
+    }
+  ]
+}

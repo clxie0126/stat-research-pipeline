@@ -1,0 +1,19 @@
+{
+  "checkpoint": "C5",
+  "revises_completed": 5,
+  "reviews_completed": 5,
+  "target_venue": "",
+  "contribution_evaluation": "",
+  "meets_target_venue": "unset",
+  "venue_gap": "",
+  "optimization_suggestions": [],
+  "plan": [
+    {
+      "id": "OPT-1",
+      "action": "",
+      "owner_skill": "manuscript-writing"
+    }
+  ],
+  "needs_lean": false,
+  "lean_obligations": []
+}

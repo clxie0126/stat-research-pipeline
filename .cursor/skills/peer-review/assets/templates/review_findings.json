@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1",
+  "round": 1,
+  "round_label": "R1",
+  "manuscript_path": "manuscript/main.tex",
+  "review_mode": "full",
+  "recommendation": "major_revision",
+  "readiness_category": "substantial development required",
+  "novelty_coverage": "unassessed",
+  "summary": "",
+  "scorecard": [],
+  "findings": [
+    {
+      "id": "REV-R1-01",
+      "severity": "major",
+      "title": "TODO short diagnostic title",
+      "category": "validity",
+      "location": "Section X / Theorem Y / Figure Z",
+      "evidence": "TODO: quote or paraphrase the manuscript statement/display",
+      "evidence_status": {
+        "provenance": "manuscript_assertion",
+        "support_status": "not_established"
+      },
+      "reader_sequence": "TODO: earliest reader failure, or empty if N/A",
+      "concern": "TODO: exact mismatch or omission",
+      "why_it_matters": "TODO: validity / novelty / interpretation / reviewer trust",
+      "edit_specification": "TODO: required change and acceptance criterion",
+      "remedy_type": "rewrite",
+      "related_claim_ids": [],
+      "related_iss_ids": [],
+      "related_publications": [],
+      "blocks_submission": true,
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema_comment": "Template and contract for workspace/reference-grounded/delta/delta_spec.json. Copy, then replace placeholder values. validate_delta_spec.py enforces the required fields and enums below.",
+  "schema_version": "1.0",
+  "meta": {
+    "title": "",
+    "depth": "focused",
+    "reference_paper": {
+      "path": "inputs/reference_paper.pdf",
+      "citation_key": "",
+      "title": "",
+      "year": null
+    },
+    "research_idea_path": "inputs/research_idea.md",
+    "research_proposal_path": "",
+    "created_at": "",
+    "updated_at": "",
+    "notes": ""
+  },
+  "deltas": [
+    {
+      "id": "DELTA-001",
+      "family": "assumption_relaxation",
+      "summary": "",
+      "keep": "",
+      "change": "",
+      "why_nontrivial": "",
+      "depends_on_reference": [],
+      "claim_ids": ["CLM-001"],
+      "theory_obligations": [],
+      "experiment_obligations": [],
+      "success_criteria": [],
+      "failure_modes": [],
+      "risk_level": "medium",
+      "status": "proposed",
+      "acceptance_basis": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-001",
+      "statement": "",
+      "origin": "adapted",
+      "evidence": {
+        "reference_location": "",
+        "delta_ids": ["DELTA-001"],
+        "notes": ""
+      },
+      "depends_on": [],
+      "verification_path": {
+        "theory": [],
+        "experiment": []
+      },
+      "status": "planned"
+    }
+  ],
+  "contribution_boundary": {
+    "inherited_backbone": [],
+    "adapted_pieces": [],
+    "novel_pieces": [],
+    "out_of_scope": [],
+    "citation_duties": []
+  },
+  "open_questions": [],
+  "handoff": {
+    "literature_evidence": false,
+    "theory_specification": false,
+    "experiment_design": false,
+    "manuscript_writing": false
+  },
+  "$handoff_comment": "Set literature_evidence true only after literature-evidence landscape_map validates (Focused Narrow / Full Deep). Peer-review still runs its own post-manuscript literature checks."
+}

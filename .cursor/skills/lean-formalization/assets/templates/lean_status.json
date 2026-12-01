@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "package": "lean-formalization",
+  "workspace": "workspace/reference-grounded",
+  "module": "M0-example",
+  "lean_formalization_complete": false,
+  "lake_build_ok": false,
+  "headline_sorry_count": null,
+  "support_sorry_count": null,
+  "unregistered_sorry_count": null,
+  "preserve_existing_gates": true,
+  "allow_experiment_design_lean": null,
+  "allow_manuscript_handoff_lean": null,
+  "inventory": "theory/lean/sorry_inventory.json",
+  "build_report": "theory/lean/build_report.json",
+  "notes": "Parallel to reports/readiness_status.json; do not overwrite informal gates when preserve_existing_gates is true.",
+  "updated_at": ""
+}

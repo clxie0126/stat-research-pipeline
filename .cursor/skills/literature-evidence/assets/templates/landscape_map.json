@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "package": "literature-evidence",
+  "meta": {
+    "workspace_root": "workspace/reference-grounded",
+    "depth": "narrow",
+    "search_date": "YYYY-MM-DD",
+    "reference_paper": {
+      "citation_key": "",
+      "title": "",
+      "year": null
+    },
+    "notes": ""
+  },
+  "coverage": "provisional",
+  "sources_searched": ["arxiv-mcp", "semantic-scholar", "openalex", "citation_seeds"],
+  "claim_bundles": [
+    {
+      "id": "BND-001",
+      "delta_ids": ["DELTA-001"],
+      "target": "TODO: inferential target",
+      "regime": "TODO: sample-size / dimension / noise regime",
+      "construction": "TODO: estimator or procedure",
+      "guarantee": "TODO: CLT / level / power / rate",
+      "delta_vs_reference": "TODO: exact difference vs reference paper"
+    }
+  ],
+  "neighborhood": [
+    {
+      "id": "NBR-001",
+      "label": "TODO: cluster label",
+      "summary": "TODO: what this line of work covers",
+      "key_works": ["CMP-001"]
+    }
+  ],
+  "comparators": [
+    {
+      "id": "CMP-001",
+      "title": "TODO: closest related work title",
+      "year": null,
+      "doi_or_arxiv": "",
+      "relation": "discovered",
+      "evidence_coverage": "abstract",
+      "verification_status": "not independently verified",
+      "notes": "Replace after search"
+    }
+  ],
+  "delta_overlap": [
+    {
+      "delta_id": "DELTA-001",
+      "overlap_status": "unknown",
+      "closest_comparator_ids": ["CMP-001"],
+      "distinction": "TODO: what would remain after subtracting the closest work",
+      "citation_duty": ["TODO: cite CMP-001 for overlapping background"],
+      "recommendation": "defer",
+      "notes": "Placeholder until Semantic Scholar / OpenAlex / full-text search is run"
+    }
+  ],
+  "open_questions": [],
+  "handoff": {
+    "ready_for_delta_lock": false,
+    "blocking_delta_ids": []
+  }
+}

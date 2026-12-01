@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.1",
+  "package": "patterned-prose",
+  "round": 0,
+  "round_label": "R0",
+  "manuscript_path": "manuscript/main.tex",
+  "scope": "abstract_and_main_body",
+  "excluded": ["appendix", "author_response", "proofs"],
+  "summary": "",
+  "open_count": 1,
+  "escalate_count": 0,
+  "findings": [
+    {
+      "id": "DAI-R0-01",
+      "category": "cliche",
+      "title": "TODO short diagnostic title",
+      "location": "Abstract / Introduction paragraph 1",
+      "evidence": "TODO: short quote of the patterned span",
+      "concern": "TODO: the tell (opener / cadence / jargon / template / chain break), not 'this is AI'",
+      "edit_specification": "TODO: paragraph-level rewrite + keep-list (citations, math, numbers, quantifiers) + acceptance",
+      "severity": "minor",
+      "blocks_submission": false,
+      "escalate_to_peer_review": false,
+      "status": "open"
+    }
+  ]
+}

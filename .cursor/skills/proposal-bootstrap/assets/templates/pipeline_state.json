@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "package": "proposal-bootstrap",
+  "policy": "auto_continue_recommended",
+  "stop_line": "ready_for_manuscript",
+  "phase": "inputs",
+  "halt_class": null,
+  "halt_reason": null,
+  "defaults": {
+    "max_repair_rounds": 5,
+    "literature_mode": "manifest_depth",
+    "proof_scope": "all_stage1_schedule_order",
+    "crowded_action": "narrow_or_defer",
+    "anticipated_action": "halt_ask",
+    "kill_candidate_action": "halt_ask",
+    "experiments": "run_if_plan_and_gate",
+    "write_manuscript": false,
+    "lean_required": true,
+    "lean_if_lake_missing": "halt_infra"
+  },
+  "decisions": [],
+  "gates": {},
+  "next": "ingest",
+  "updated_at": ""
+}

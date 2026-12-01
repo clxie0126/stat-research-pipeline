@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "search_date": "YYYY-MM-DD",
+  "source": "arxiv-mcp+semantic-scholar+openalex",
+  "coverage": "provisional",
+  "queries": [
+    {
+      "query": "",
+      "backend": "semantic-scholar",
+      "limit": 20,
+      "year_from": null,
+      "sort": "relevance_score",
+      "result_count": 0,
+      "notes": ""
+    }
+  ],
+  "citation_checks": [
+    {
+      "manuscript_key": "",
+      "identifier": "",
+      "verification_status": "manual_needed",
+      "supports_attached_statement": "unassessed",
+      "notes": ""
+    }
+  ],
+  "decisive_comparators": [
+    {
+      "title": "",
+      "doi_or_arxiv": "",
+      "verification_status": "not independently verified",
+      "discovery_citation_status": "found independently and uncited",
+      "overlap_status": "indeterminate",
+      "notes": ""
+    }
+  ]
+}

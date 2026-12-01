@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "package": "patterned-prose",
+  "round_label": "R0",
+  "before_path": "reports/patterned-prose/R0/main_before.tex",
+  "after_path": "manuscript/main.tex",
+  "verdict": "PASS",
+  "removed_labels": [],
+  "removed_math": [],
+  "changed_envs": [],
+  "missing_lock_phrases": [],
+  "numeric_mismatches": [],
+  "notes": ""
+}

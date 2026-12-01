@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "package": "proposal-bootstrap",
+  "policy": "seed_later",
+  "proposal_path": "inputs/research_proposal.md",
+  "seeds": [
+    {
+      "obligation_id": "LEM-S1",
+      "source": "inputs/research_proposal.md",
+      "anchor": "Appendix S",
+      "source_file": "",
+      "status": "working_draft_unverified"
+    }
+  ]
+}

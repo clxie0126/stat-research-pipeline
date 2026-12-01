@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "package": "proposal-bootstrap",
+  "source_path": "",
+  "slug": "",
+  "working_title": "",
+  "secondary_title": "",
+  "date": "",
+  "base_paper": {
+    "cite": "",
+    "title": "",
+    "arxiv_id": "",
+    "doi": "",
+    "year": null
+  },
+  "added_ingredients": [],
+  "research_questions": [],
+  "citation_map": [
+    {
+      "role": "",
+      "cite": "",
+      "arxiv_id": "",
+      "doi": "",
+      "dest": "optional"
+    }
+  ],
+  "claims": [
+    {
+      "id": "THM-A",
+      "kind": "theorem",
+      "raw_label": "A",
+      "title": "",
+      "optional": false,
+      "positioning_only": false,
+      "statement_excerpt": "",
+      "method": "",
+      "appendix_ref": "",
+      "class_language": []
+    }
+  ],
+  "assumptions": [],
+  "roadmap": "",
+  "experiments": {
+    "present": false,
+    "items": []
+  },
+  "depth_default": "focused",
+  "proof_draft_index": [
+    {
+      "obligation_id": "",
+      "appendix": "",
+      "anchor": "",
+      "source_file": "",
+      "status": "working_draft_unverified"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "CFL-001",
+      "severity": "warning",
+      "kind": "",
+      "message": "",
+      "locations": []
+    }
+  ]
+}

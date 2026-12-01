@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "package": "literature-evidence",
+  "search_date": "YYYY-MM-DD",
+  "source": "arxiv-mcp+semantic-scholar+openalex",
+  "coverage": "provisional",
+  "api_available": true,
+  "queries": [
+    {
+      "query": "",
+      "backend": "semantic-scholar",
+      "limit": 20,
+      "year_from": null,
+      "sort": "relevance_score",
+      "result_count": 0,
+      "bundle_ids": [],
+      "notes": ""
+    }
+  ],
+  "seed_citations_checked": [],
+  "errors": [],
+  "decisive_comparators": []
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "package": "lean-formalization",
+  "workspace": "workspace/reference-grounded",
+  "lean_root": "theory/lean",
+  "module": "M0-example",
+  "lake_build_ok": null,
+  "headline_sorry": [],
+  "support_sorry": [],
+  "headline_sorry_count": 0,
+  "support_sorry_count": 0,
+  "unregistered_sorry": [],
+  "missing_obligation_decls": [],
+  "closed_decls": [],
+  "updated_at": ""
+}

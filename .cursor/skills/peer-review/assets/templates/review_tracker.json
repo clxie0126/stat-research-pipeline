@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "package": "peer-review",
+  "round": 1,
+  "round_id": "round_01",
+  "persona": "statistics-journal-referee",
+  "recommendation_posture": "revise_before_submission",
+  "manuscript": {
+    "tex": "manuscript/main.tex",
+    "pdf": "manuscript/main.pdf",
+    "handoff": "reports/manuscript_handoff.md"
+  },
+  "materials_reviewed": [],
+  "created_at": "",
+  "updated_at": "",
+  "findings": [
+    {
+      "id": "REV-001",
+      "severity": "major",
+      "title": "",
+      "location": "",
+      "evidence": "",
+      "concern": "",
+      "why_it_matters": "",
+      "remedy_type": "rewrite",
+      "edit_specification": "",
+      "claim_ids": [],
+      "depends_on": [],
+      "status": "open",
+      "author_note": "",
+      "response_pointer": "author_response.md#REV-001",
+      "resolution_note": ""
+    }
+  ],
+  "questions": [],
+  "revision_sequence": ["REV-001"],
+  "counts": {
+    "critical": 0,
+    "major": 0,
+    "moderate": 0,
+    "minor": 0,
+    "open": 0
+  }
+}

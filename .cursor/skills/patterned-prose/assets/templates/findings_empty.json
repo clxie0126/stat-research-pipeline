@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.1",
+  "package": "patterned-prose",
+  "round": 0,
+  "round_label": "R0",
+  "manuscript_path": "manuscript/main.tex",
+  "scope": "abstract_and_main_body",
+  "excluded": ["appendix", "author_response", "proofs"],
+  "summary": "Abstract and main body already sit in the target register; intro–method–result–discussion chain lines up.",
+  "open_count": 0,
+  "escalate_count": 0,
+  "findings": []
+}

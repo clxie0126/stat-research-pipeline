@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.1",
+  "package": "proof-drafting",
+  "workspace": "workspace/reference-grounded",
+  "updated_at": "",
+  "statement_sources": [
+    "theory/statements/lemmas.md",
+    "theory/statements/theorems.md",
+    "theory/assumptions.md"
+  ],
+  "facts": [
+    {
+      "id": "<LEM-or-THM-ID>",
+      "kind": "lemma",
+      "module": "<MODULE_ID>",
+      "depends_on": [],
+      "statement_hash": "sha256:",
+      "hashed_from": "statements",
+      "draft_status": null,
+      "closure": "open",
+      "closed_by": null,
+      "closed_at": null,
+      "reopen_reason": null,
+      "predecessor_hashes": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": "<DEP-ID>",
+      "to": "<LEM-or-THM-ID>"
+    }
+  ],
+  "reopened": [],
+  "notes": "closure=closed may be written only by proof-verification via close_facts.py. Ledger CLOSED-LOCAL is not graph closed. Hash drift reopens a fact and all descendants."
+}
