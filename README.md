@@ -6,9 +6,19 @@ Skills that carry one statistics or data-science paper from a research proposal 
 
 This project was first built and verified in Cursor. The skills and the orchestration framework can be migrated to other agent tools, such as Codex, CC, and Harness.
 
-The contracts submitted with this package are in [`.cursor/skills/`](.cursor/skills/). They are the 2026-11-29 snapshot recorded in [`VERSION`](VERSION): fifteen contracts, with `.cursor/skills/humanizer/abstract-writing/SKILL.md` as the `humanizer-abstract` module. Bytecode caches and `venue-adaptation` are not included.
+The contracts submitted with this package are in [`.cursor/skills/`](.cursor/skills/). They are the 2026-11-29 snapshot recorded in [`VERSION`](VERSION): fifteen contracts, with `.cursor/skills/humanizer/abstract-writing/SKILL.md` as the `humanizer-abstract` module. Bytecode caches are not included.
 
 Open **this directory** as the Cursor project. Cursor loads these contracts from `.cursor/skills/`. The technical report states the contracts. These pages say how to start a run. Where a script and a prose note disagree, the script and the JSON file named by the skill are authoritative.
+
+## Examples
+
+[`examples/`](examples/) holds three sample papers produced with this pipeline (work drafts, not submissions):
+
+1. [`demo1.pdf`](examples/demo1.pdf) — *Detection Boundaries and False Spectral Spikes under Dithered Quantization* (detection boundary and contiguity/singularity for dithered quantized spiked models).
+2. [`demo2.pdf`](examples/demo2.pdf) — *Anti-concentration for Selected Coordinates and an Explicit Same-Sample Remainder under a Smooth Studentized-Mean Envelope* (selected-maxima anti-concentration and same-sample Kolmogorov remainders).
+3. [`demo3.pdf`](examples/demo3.pdf) — *In-context ridge with an observed task prior: mean covariance, dense-regime concentration, and a plug-in alignment limit* (observed task-prior ridge, dense-regime concentration, and plug-in alignment).
+
+On these papers, **Grok 4.7 xHigh Fast** carried out more than 95% of the work. Each paper ran about 30–60 rounds of the review–revise loop. A researcher still needs to intervene at critical branching points.
 
 ## Start
 

@@ -6,9 +6,19 @@
 
 本项目最初在 Cursor 中搭建并进行验证。可以把 skills 和编排框架迁移到其他 agent 工具上使用，如 Codex、CC、Harness 等。
 
-随包提交的合同在 [`.cursor/skills/`](.cursor/skills/)。它们是 [`VERSION`](VERSION) 所记的 2026-11-29 快照：十五份合同，其中 `.cursor/skills/humanizer/abstract-writing/SKILL.md` 是 `humanizer-abstract` 模块。字节码缓存和 `venue-adaptation` 不在本快照里。
+随包提交的合同在 [`.cursor/skills/`](.cursor/skills/)。它们是 [`VERSION`](VERSION) 所记的 2026-11-29 快照：十五份合同，其中 `.cursor/skills/humanizer/abstract-writing/SKILL.md` 是 `humanizer-abstract` 模块。字节码缓存不在本快照里。
 
 把**本目录**作为 Cursor 项目打开。Cursor 从 `.cursor/skills/` 加载这些合同。技术报告陈述这些合同。本页说明如何开一次运行。脚本与说明文字不一致时，以脚本和该技能点名的 JSON 文件为准。
+
+## 样例论文
+
+[`examples/`](examples/) 中放了三篇由本流水线产出的样例论文（工作草稿，非投稿稿）：
+
+1. [`demo1.pdf`](examples/demo1.pdf) — *Detection Boundaries and False Spectral Spikes under Dithered Quantization*（抖动量化尖峰模型的检测边界与邻接/奇异性）。
+2. [`demo2.pdf`](examples/demo2.pdf) — *Anti-concentration for Selected Coordinates and an Explicit Same-Sample Remainder under a Smooth Studentized-Mean Envelope*（选定坐标极大值的反集中，以及同一样本 Kolmogorov 余项）。
+3. [`demo3.pdf`](examples/demo3.pdf) — *In-context ridge with an observed task prior: mean covariance, dense-regime concentration, and a plug-in alignment limit*（观测任务先验下的 in-context ridge、稠密体制集中与 plug-in 对齐极限）。
+
+这三篇中，**Grok 4.7 xHigh Fast** 完成了超过 95% 的工作；每篇论文大约进行了 30–60 轮审稿—改稿循环。研究人员仍需在关键的分叉节点介入。
 
 ## 开始
 
@@ -31,7 +41,7 @@
 
 **Humanizer。** `reports/peer-review/loop_state.json` 的 `phase=stopped`，且 `stop_reason` 为 `post_accept_verified`、`exit_gate_clear`、`ready_enough` 或 `blocking_cleared` 时，编排器问一次：审稿环已经结束。要开 humanizer 分叉吗？同意后，通用手稿被复制到 `workspace/<slug>/humanizer/`，只改这份副本；通用 `manuscript/` 保持只读。尚未回答时，两棵树都保持原样。初稿刚写完、审稿环仍开着、或停因为 `max_rounds_reached`、`user_abort` 时，不问这个问题。
 
-稿前这一轮按默认值自己往下走，不必逐跳说「继续」，也不在这一轮要求写论文。本快照不含 `venue-adaptation`，点出一个期刊名不会打开投稿分叉。
+稿前这一轮按默认值自己往下走，不必逐跳说「继续」，也不在这一轮要求写论文。
 
 ## 会停下来等人的情况
 
