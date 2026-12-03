@@ -8,7 +8,13 @@ This project was first built and verified in Cursor. The skills and the orchestr
 
 The contracts submitted with this package are in [`.cursor/skills/`](.cursor/skills/). They are the 2026-11-29 snapshot recorded in [`VERSION`](VERSION): fifteen contracts, with `.cursor/skills/humanizer/abstract-writing/SKILL.md` as the `humanizer-abstract` module. Bytecode caches are not included.
 
-Open **this directory** as the Cursor project. Cursor loads these contracts from `.cursor/skills/`. The technical report states the contracts. These pages say how to start a run. Where a script and a prose note disagree, the script and the JSON file named by the skill are authoritative.
+Open **this directory** as the Cursor project. Cursor loads these contracts from `.cursor/skills/`. The technical report is in [main.pdf](main.pdf). It states the contracts. These pages say how to start a run. Where a script and a prose note disagree, the script and the JSON file named by the skill are authoritative.
+
+## Orchestration
+
+![Orchestration of the skills framework](docs/orchestration.svg)
+
+The left column is the pre-manuscript regime. It calls the proof hop on the right, one obligation at a time, and returns for the experiment decision. A later plan that sets `needs_lean` uses that same hop, then starts the next review cycle at `R0`. After a clean stop the pipeline asks once whether to open humanizer.
 
 ## Examples
 
@@ -58,3 +64,7 @@ A live paper has one root, `workspace/<slug>/`. The slug comes from the proposal
 | `reports/` | the active orchestrator | The three loop-state files, the handoff page, and the review and prose ledgers. |
 
 One object keeps one identifier from the file that mints it until the file that cites it: `CLM-*` for a claim, `LEM-*` / `THM-*` for an obligation, `USE-A/B/C` for a step rating, `ISS-*` for an issue, `REV-*` for a referee finding, `DAI-*` for a prose finding, and `OPT-*` for a planned change.
+
+## Contact
+
+Contact Chuanlong Xie at clxie@bnu.edu.cn.
