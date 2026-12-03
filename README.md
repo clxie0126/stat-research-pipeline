@@ -12,7 +12,7 @@ Open **this directory** as the Cursor project. Cursor loads these contracts from
 
 ## Orchestration
 
-![Orchestration of the skills framework](docs/orchestration.svg)
+![Orchestration of the skills framework](docs/main-p11.png)
 
 The left column is the pre-manuscript regime. It calls the proof hop on the right, one obligation at a time, and returns for the experiment decision. A later plan that sets `needs_lean` uses that same hop, then starts the next review cycle at `R0`. After a clean stop the pipeline asks once whether to open humanizer.
 
